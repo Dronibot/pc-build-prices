@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "updatedAt": "2026-12-02T13:51:07.674Z",
+=======
+ "updatedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
  "rates": {
   "EUR": 49.1148,
   "date": "03.12.2026",
@@ -12,7 +16,11 @@
    "blocked": false,
    "gone": true,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Red Tech",
    "last": null,
    "lastPrice": null,
@@ -258,7 +266,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Cyberport",
    "last": null,
    "lastPrice": null,
@@ -545,11 +557,15 @@
   },
   "https://www.amazon.de/CORSAIR-Vengeance-6000MHz-Kompatibler-Computerspeicher/dp/B0CBRJ63RT": {
    "ok": false,
-   "error": "Amazon не показує ціну автоматичним запитам",
+   "error": "магазин блокує автоматичні запити (HTTP 503)",
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -783,11 +799,15 @@
   },
   "https://www.amazon.de/dp/B0H3C6XHGK": {
    "ok": false,
-   "error": "Amazon не показує ціну автоматичним запитам",
+   "error": "магазин блокує автоматичні запити (HTTP 503)",
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -1073,7 +1093,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -1195,11 +1219,15 @@
   },
   "https://www.amazon.de/dp/B0DJDM7V1R/?smid=A239JPI0V71LBC&creative=6742&camp=1638&creativeASIN=B0DJDM7V1R": {
    "ok": false,
-   "error": "Amazon не показує ціну автоматичним запитам",
+   "error": "магазин блокує автоматичні запити (HTTP 503)",
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -1365,7 +1393,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -3055,11 +3087,15 @@
   },
   "https://www.amazon.de/dp/B0BTZB7F88": {
    "ok": false,
-   "error": "Amazon не показує ціну автоматичним запитам",
+   "error": "магазин блокує автоматичні запити (HTTP 503)",
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -3377,7 +3413,11 @@
    "blocked": false,
    "gone": true,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "de-store.msi.com",
    "last": null,
    "lastPrice": null,
@@ -3391,7 +3431,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -3661,11 +3705,15 @@
   },
   "https://www.amazon.de/dp/B0DJDM7V1R": {
    "ok": false,
-   "error": "Amazon не показує ціну автоматичним запитам",
+   "error": "магазин блокує автоматичні запити (HTTP 503)",
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -3679,7 +3727,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-02T13:51:07.674Z",
+=======
+   "checkedAt": "2026-12-02T13:52:13.891Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -4265,7 +4317,7 @@
    "Amazon.de": {
     "ok": 0,
     "fail": 5,
-    "error": "Amazon не показує ціну автоматичним запитам"
+    "error": "магазин блокує автоматичні запити (HTTP 503)"
    },
    "Galaxus": {
     "ok": 0,
