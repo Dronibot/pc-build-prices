@@ -1,5 +1,9 @@
 {
+<<<<<<< Updated upstream
  "updatedAt": "2026-12-31T17:51:03.289Z",
+=======
+ "updatedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
  "rates": {
   "EUR": 48.0397,
   "date": "01.01.2027",
@@ -12,7 +16,11 @@
    "blocked": false,
    "gone": true,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Red Tech",
    "last": null,
    "lastPrice": null,
@@ -274,7 +282,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Cyberport",
    "last": null,
    "lastPrice": null,
@@ -565,7 +577,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -803,7 +819,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -1089,7 +1109,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -1263,7 +1287,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -1437,7 +1465,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -3059,7 +3091,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -3377,7 +3413,11 @@
    "blocked": false,
    "gone": true,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "de-store.msi.com",
    "last": null,
    "lastPrice": null,
@@ -3391,7 +3431,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
@@ -3661,7 +3705,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Amazon.de",
    "last": null,
    "lastPrice": null,
@@ -3675,7 +3723,11 @@
    "blocked": true,
    "gone": false,
    "noOffers": false,
+<<<<<<< Updated upstream
    "checkedAt": "2026-12-31T17:51:03.289Z",
+=======
+   "checkedAt": "2026-12-31T17:53:14.892Z",
+>>>>>>> Stashed changes
    "shop": "Galaxus",
    "last": null,
    "lastPrice": null,
